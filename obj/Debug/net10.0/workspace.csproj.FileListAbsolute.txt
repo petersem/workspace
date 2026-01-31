@@ -12,3 +12,4 @@
 /workspace/obj/Debug/net10.0/workspace.pdb
 /workspace/obj/Debug/net10.0/workspace.genruntimeconfig.cache
 /workspace/obj/Debug/net10.0/ref/workspace.dll
+/workspace/obj/Debug/net10.0/workspace.sourcelink.json

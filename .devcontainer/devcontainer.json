@@ -14,7 +14,7 @@
                "settings": {
                    "files.autoSaveDelay": 2000,
                    "files.autoSave": "afterDelay",                    
-                   "workbench.colorTheme": "Abyss" //"Visual Studio Dark"
+                   "workbench.colorTheme": "Kimbie Dark"
                },
                "extensions": [
                     "ms-dotnettools.csdevkit"
