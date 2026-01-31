@@ -1,0 +1,24 @@
+{
+     "image": "mcr.microsoft.com/devcontainers/dotnet",
+
+     "name": "Matts Dot Net dev container",
+     "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind,consistency=cached",
+     "workspaceFolder": "/workspace",
+
+     "features": {
+          "ghcr.io/devcontainers/features/dotnet:2": {}
+     },
+
+     "customizations": {
+          "vscode": {
+               "settings": {
+                   "files.autoSaveDelay": 2000,
+                   "files.autoSave": "afterDelay",                    
+                   "workbench.colorTheme": "Abyss" //"Visual Studio Dark"
+               },
+               "extensions": [
+                    "ms-dotnettools.csdevkit"
+               ]
+          }
+     }
+}
